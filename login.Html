@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login | FC Bagimu Negeriku</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="login-container">
+    <h2>Login</h2>
+    <form class="login-form" id="loginForm">
+      <label for="username">Username</label>
+      <input
+        type="text"
+        id="username"
+        name="username"
+        required
+        placeholder="Masukkan username"
+        autocomplete="username"
+      />
+
+      <label for="password">Password</label>
+      <div class="password-wrapper">
+        <input
+          type="password"
+          id="password"
+          name="password"
+          required
+          placeholder="Masukkan password"
+          autocomplete="current-password"
+        />
+        <button type="button" id="togglePassword">👁</button>
+      </div>
+
+      <button type="submit">Masuk</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
